@@ -1,0 +1,18 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/services/
+
+- Private:
+   - Cloud:
+        href: https://nc.kyrtech.net
+        description: Nextcloud Storage
+
+- SPD:
+    - RIS:
+        href: https://ratsinfo.ratingen.de
+        description: Ratsinformationen
+
+- My Third Group:
+    - My Third Service:
+        href: http://localhost/
+        description: Homepage is 😎
